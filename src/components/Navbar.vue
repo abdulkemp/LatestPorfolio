@@ -43,7 +43,7 @@
 
       <!-- DOWNLOAD CV -->
       <a
-        href="/CV-of-Abdul-Azeez-Kemp.pdf"
+        href="/CV-Abdul-Azeez-Kemp.pdf"
         download
         class="hidden w-fit items-center gap-2 rounded-[25px] border-2 border-white bg-transparent px-4 py-2 text-sm font-black text-white shadow-sm shadow-cyan-500/20 transition-all duration-300 hover:bg-white hover:text-black lg:inline-flex"
       >
