@@ -30,8 +30,8 @@ const route = useRoute();
 const sectionByPath = {
   "/": "home",
   "/about": "about",
-  "/services": "experience",
-  "/work": "projects",
+  "/experience": "experience",
+  "/projects": "projects",
   // "/process": "process",
   "/contact": "contact",
   // "/review": "review",
