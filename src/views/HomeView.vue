@@ -1,28 +1,28 @@
 <template>
   <section
-    class="relative isolate flex h-[90vh] w-full flex-row items-center justify-start overflow-hidden text-black sm:px-8 lg:px-10"
+    class="relative isolate flex min-h-[80svh] w-full items-center overflow-hidden bg-cover bg-center py-24 text-black sm:min-h-[90svh] sm:py-20"
     :style="{ backgroundImage: `url(${heroBackground})` }"
   >
-    <div class="w-full h-fit ">
-      <div class="w-1/2 flex flex-col gap-4 pl-10">
-        <h2 class="text-blue-500 text-2xl font-bold">Hello I'm,</h2>
-        <h1 class="text-6xl text-white font-bold">
+    <div class="mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
+      <div class="flex w-full flex-col gap-4 lg:w-1/2">
+        <h2 class="text-2xl font-bold text-blue-500">Hello I'm,</h2>
+        <h1 class="text-4xl font-bold text-white sm:text-5xl lg:text-6xl">
           Abdul Azeez <span class="text-blue-500 font-bold">Kemp</span>
         </h1>
-        <h2 class="text-xl font-bold text-white">
+        <h2 class="text-lg font-bold text-white sm:text-xl">
           Intermediate Software Developer
         </h2>
-        <p class="text-lg w-3/4 text-gray-400">
+        <p class="w-full text-base text-gray-400 sm:w-3/4 sm:text-lg">
           I build modern, scalable web applications using PHP, Vue and modern web technologies. I enjoy turning ideas into clean, friendly and user-friendly solutions.
         </p>
-        <div class="mt-10 flex items-center gap-x-6">
+        <div class="mt-6 flex flex-wrap items-center gap-3 sm:mt-10 sm:gap-x-6 view">
           <BaseButton
-          variant="hero"
-            class=" cursor-pointer"
+            variant="hero"
+            class="cursor-pointer"
           >
             <RouterLink
               to="/projects"
-              class="rounded-md p-1 text-sm font-bold text-white lg:inline-flex w-fit items-center gap-2"
+              class="inline-flex w-fit items-center gap-2 rounded-md p-1 text-sm font-bold text-white"
             >
               View My Work <PhArrowRight :size="16" />
             </RouterLink>
@@ -34,9 +34,9 @@
           >
             <RouterLink
               to="/contact"
-              class="rounded-md px-3 py-1 text-sm font-bold text-white lg:inline-flex w-fit items-center gap-2"
+              class="inline-flex w-fit items-center gap-2 rounded-md px-3 py-1 text-sm font-bold text-white"
             >
-              Contact Me <PhArrowRight :size="16" class="text-white"/>
+              Contact Me <PhArrowRight :size="16" class="text-white" />
             </RouterLink>
           </BaseButton>
         </div>
@@ -61,3 +61,10 @@ import { PhArrowRight } from "@phosphor-icons/vue";
 import { RouterLink } from "vue-router";
 import heroBackground from '@/assets/hero-background.png'
 </script>
+
+
+<style scoped>
+.view {
+  visibility: hidden;
+}
+</style>
