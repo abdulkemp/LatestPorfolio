@@ -17,9 +17,7 @@
       <div class="grid w-full grid-cols-1 gap-4 sm:grid-cols-2 lg:w-[65%] xl:grid-cols-3">
         <!-- EMAIL -->
         <a
-          href="https://mail.google.com/mail/?view=cm&fs=1&to=aakemp786@gmail.com&su=Portfolio%20enquiry"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="mailto:abdulazeezkemp@gmail.com"
           class="group flex min-w-0 items-center gap-4 rounded-xl border border-slate-200 bg-white p-4 transition-all duration-300 hover:-translate-y-1 hover:border-indigo-300 hover:shadow-lg hover:shadow-indigo-500/10"
         >
           <div

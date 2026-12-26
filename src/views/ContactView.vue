@@ -133,30 +133,61 @@
       </div>
 
       <!-- CTA -->
-      <div class="flex flex-wrap items-center gap-4">
-        <BaseButton to="/contact" variant="hero" size="lg">
-          <span class="flex items-center gap-2">
+      <div class="flex flex-col gap-5 border-t border-white/10 pt-6">
+        <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <h3 class="text-lg font-semibold text-white">Contact Information</h3>
+            <p class="mt-1 text-sm leading-6 text-gray-400">
+              Have an opportunity in mind? I’d be glad to hear from you.
+            </p>
+          </div>
+
+          <a
+            href="mailto:abdulazeezkemp@gmail.com"
+            class="inline-flex w-full items-center justify-center gap-2 rounded-lg border border-blue-500 bg-blue-500 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-blue-400 hover:bg-blue-400 sm:w-fit"
+          >
             Discuss an Opportunity
             <PhArrowRight :size="18" weight="bold" />
-          </span>
-        </BaseButton>
+          </a>
+        </div>
 
-        <a
-          href="https://www.linkedin.com/in/abdul-azeez-kemp-3b468121a/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="flex items-center gap-2 text-sm font-medium text-gray-300 transition-colors hover:text-blue-400"
-        >
-          <PhLinkedinLogo :size="20" weight="bold" />
-          View LinkedIn
-        </a>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <a
+            href="mailto:abdulazeezkemp@gmail.com"
+            class="flex min-w-0 items-center gap-3 rounded-lg border border-white/10 bg-gray-900/60 p-4 transition-colors hover:border-blue-400/50"
+          >
+            <div
+            class="flex h-5 w-5 shrink-0 items-center justify-center text-indigo-600 transition-colors group-hover:bg-indigo-600 group-hover:text-white"
+          >
+            <PhEnvelopeSimple :size="24" weight="fill" />
+          </div>
+            <span class="min-w-0">
+              <span class="block text-sm font-semibold text-white">Email</span>
+              <span class="block truncate text-xs text-gray-400">abdulazeezkemp@gmail.com</span>
+            </span>
+          </a>
+
+          <a
+            class="flex min-w-0 items-center gap-3 rounded-lg border border-white/10 bg-gray-900/60 p-4 transition-colors hover:border-blue-400/50"
+          >
+            <div
+            class="flex h-5 w-5 shrink-0 items-center justify-center text-indigo-600 transition-colors group-hover:bg-indigo-600 group-hover:text-white"
+          >
+            <PhPhone :size="24" weight="fill" />
+          </div>
+            <span class="min-w-0">
+              <span class="block text-sm font-semibold text-white">Phone</span>
+              <span class="block truncate text-xs text-gray-400">+27 82 886 9476</span>
+            </span>
+          </a>
+        </div>
       </div>
     </div>
   </section>
 </template>
 
 <script setup>
-import { PhArrowRight, PhLinkedinLogo } from '@phosphor-icons/vue'
+import { PhArrowRight, PhEnvelopeSimple, PhPhone } from '@phosphor-icons/vue'
 
 import { Icon } from '@iconify/vue'
 

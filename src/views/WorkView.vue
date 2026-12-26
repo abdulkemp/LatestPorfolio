@@ -33,7 +33,7 @@
         >
           <template #header>
             <div
-              class="aspect-[16/10] w-full overflow-hidden rounded-xl bg-slate-100"
+              class="aspect-16/10 w-full overflow-hidden rounded-xl bg-slate-100"
             >
               <img
                 :src="service.image"
