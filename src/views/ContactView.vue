@@ -102,7 +102,7 @@
       <div class="flex flex-col gap-4 border-t border-white/10 pt-6">
         <h3 class="text-lg font-semibold text-white">Technical Expertise</h3>
 
-        <div class="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 xl:grid-cols-3">
           <div
             v-for="expertise in expertiseItems"
             :key="expertise.title"

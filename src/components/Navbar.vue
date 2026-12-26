@@ -32,7 +32,7 @@
           v-for="item in navItems"
           :key="item.path"
           :to="item.path"
-          class="rounded-md px-4 py-2 text-sm font-bold text-white transition-all duration-300 hover:bg-white/15"
+          class="rounded-md px-2 py-2 text-sm font-bold text-white transition-all duration-300 hover:bg-white/15 lg:px-4"
           :class="{
             'bg-white/15': route.path === item.path,
           }"
@@ -122,8 +122,8 @@ onUnmounted(() => {
 const navItems = [
   { label: 'Home', path: '/' },
   { label: 'About', path: '/about' },
-  { label: 'Experience', path: '/experience' },
-  { label: 'Projects', path: '/projects' },
+  { label: 'Experience', path: '/services' },
+  { label: 'Projects', path: '/work' },
   { label: 'Contact', path: '/contact' },
 ]
 </script>
