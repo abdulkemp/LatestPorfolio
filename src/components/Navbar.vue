@@ -43,9 +43,9 @@
 
       <!-- DOWNLOAD CV -->
       <a
-        href="/dist/CV-Abdul-Azeez-Kemp.pdf"
+        href="/CV-Abdul-Azeez-Kemp.pdf"
         download="CV-Abdul-Azeez-Kemp.pdf"
-        class="hidden w-fit items-center gap-2 rounded-[25px] border-2 border-white bg-transparent px-4 py-2 text-sm font-black text-white shadow-sm shadow-cyan-500/20 transition-all duration-300 hover:bg-white hover:text-black lg:inline-flex"
+        class="hidden w-fit items-center gap-2 rounded-[25px] border-2 border-white bg-transparent px-4 py-2 text-sm font-black text-white shadow-sm shadow-cyan-500/20 transition-all duration-300 hover:bg-white hover:text-black md:inline-flex"
       >
         Download CV
 
@@ -82,6 +82,15 @@
         >
           {{ item.label }}
         </RouterLink>
+
+        <a
+          href="/CV-Abdul-Azeez-Kemp.pdf"
+          download="CV-Abdul-Azeez-Kemp.pdf"
+          class="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-md bg-white px-4 py-3 text-sm font-black text-black transition-all duration-300 hover:bg-cyan-400"
+        >
+          Download CV
+          <PhDownloadSimple :size="16" />
+        </a>
       </div>
     </div>
   </header>
