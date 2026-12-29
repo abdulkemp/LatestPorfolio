@@ -11,7 +11,7 @@
           <h1 class="text-3xl font-bold sm:text-4xl">
             Some of my recent projects
           </h1>
-          <p>A few projects of I've worked on.</p>
+          <p>A few projects I've worked on.</p>
         </div>
         <div v-if="projects.length >= 3">
           <RouterLink
